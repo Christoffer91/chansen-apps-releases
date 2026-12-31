@@ -1,0 +1,27 @@
+<?xml version='1.0' encoding='utf-8'?>
+<rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+  <channel>
+    <title>MacLocalDictation</title>
+    <item>
+      <title>1.3.7 beta</title>
+      <pubDate>Thu, 31 Dec 2026 14:25:14 +0000</pubDate>
+      <link>https://github.com/Christoffer91/chansen-apps-releases/releases/tag/mac-beta-dictation-1.3.7-capture-1.2.6</link>
+      <sparkle:version>1115</sparkle:version>
+      <sparkle:shortVersionString>1.3.7</sparkle:shortVersionString>
+      <sparkle:channel>beta</sparkle:channel>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+      <enclosure url="https://github.com/Christoffer91/chansen-apps-releases/releases/download/mac-beta-dictation-1.3.7-capture-1.2.6/MacLocalDictation-1.3.7-1115.dmg" length="12406672" type="application/octet-stream" sparkle:edSignature="K673rLb6QxGcKUhSzuCRfgEk8UPV+eYkagOHFxq9UfUEgKY4keJCnfRUk+5IH+D9O0Bp9JOCzxHE1kVpyohLBw==" />
+    </item>
+    <item>
+      <title>1.0.65</title>
+      <pubDate>Thu, 03 Dec 2026 14:31:30 +0000</pubDate>
+      <link>https://github.com/Christoffer91/chansen-apps-releases</link>
+      <sparkle:version>1065</sparkle:version>
+      <sparkle:shortVersionString>1.0.65</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+      <enclosure url="https://github.com/Christoffer91/chansen-apps-releases/releases/download/dictation-v1.0.65/MacLocalDictation-1.0.65.zip" length="9926935" type="application/octet-stream" sparkle:edSignature="DyraMMaKZUBF0RG0EvwHrzeSQQ1jbsYj7ILuItUUXRZPjGBJUf3DSDX7I5DadXgT2NTQ/csq1gmJU8HMbytMDQ==" />
+    </item>
+  </channel>
+</rss>
