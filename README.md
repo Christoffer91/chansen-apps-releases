@@ -1,71 +1,31 @@
 # Local Dictation & Local Capture
 
-Two native macOS apps for turning speech into useful text. Choose **Local Dictation** for everyday voice typing, or **Local Capture** for recordings, meetings, and Day Logs.
+Write by voice or turn a meeting into a searchable transcript. After the first model download, both apps can work offline.
 
-**Apple Silicon (M1 or newer) | macOS 14 or newer**
+**Mac with Apple silicon · macOS 14 or later** · Download either app or both.
 
-<table>
-<tr>
-<td width="50%" valign="top">
+| Local Dictation | Local Capture |
+| :--- | :--- |
+| Press a shortcut to speak into the app you’re using. Save spellings for names and technical terms. | Transcribe audio or video files. Record meetings with Day Log and review the text by speaker. |
+| **[Stable 1.0.65](https://github.com/Christoffer91/chansen-apps-releases/releases/download/dictation-v1.0.65/MacLocalDictation-1.0.65-1065.dmg "Download Local Dictation for Mac")** · [Beta 1.3.7](https://github.com/Christoffer91/chansen-apps-releases/releases/download/mac-beta-dictation-1.3.7-capture-1.2.6/MacLocalDictation-1.3.7-1115.dmg "Download Local Dictation beta for Mac") | **[Stable 1.0.65](https://github.com/Christoffer91/chansen-apps-releases/releases/download/dictation-v1.0.65/MacLocalCapture-1.0.65-165.dmg "Download Local Capture for Mac")** · [Beta 1.2.6](https://github.com/Christoffer91/chansen-apps-releases/releases/download/mac-beta-dictation-1.3.7-capture-1.2.6/MacLocalCapture-1.2.6-192.dmg "Download Local Capture beta for Mac") |
+| ![Dictation with its microphone button and keyboard shortcut](assets/dictation-home.png) | ![Capture with options to open a file or start a Day Log](assets/capture-home.png) |
 
-### Local Dictation
+Use **Stable** for everyday work. **Beta** lets you try newer features. Back up important work before switching. The previews use sample data and may differ from your version.
 
-**Speak instead of typing.**
+[Stable notes and checksums](https://github.com/Christoffer91/chansen-apps-releases/releases/tag/dictation-v1.0.65) · [Beta notes and checksums](https://github.com/Christoffer91/chansen-apps-releases/releases/tag/mac-beta-dictation-1.3.7-capture-1.2.6) · [All releases](https://github.com/Christoffer91/chansen-apps-releases/releases)
 
-- Dictate with a global shortcut or push-to-talk.
-- Turn audio files into text.
-- Keep recurring names and terminology in your vocabulary.
+## Get started
 
-[**Download Local Dictation 1.0.47**](https://github.com/Christoffer91/chansen-apps-releases/releases/download/dictation-v1.0.47/MacLocalDictation-1.0.47-1047.dmg)
+1. Open the downloaded disk image and drag the app to **Applications**. If you’re upgrading, quit the app first and replace the existing copy.
+2. Open the app from **Applications** and download a local speech model.
+3. Allow **Microphone** access to record. Dictation may ask for **Accessibility** to insert text. Capture may ask for **Screen Recording** to include system audio.
 
-</td>
-<td width="50%" valign="top">
+To check a download, compare its SHA-256 checksum with the entry in `SHA256SUMS` on the same release. Use **Check for Updates** for stable releases. To install the public beta, use the beta link above.
 
-### Local Capture
+## Privacy and accuracy
 
-**Turn longer recordings into something you can review.**
+For on-device transcription, select a local speech model and leave cloud features off. Cloud features require your own provider access. They send data to that provider and may incur charges. Downloads and update checks also use the internet.
 
-- Transcribe recordings and meeting audio.
-- Review speaker-aware transcripts.
-- Use Day Log to capture and revisit your workday.
+Review how long each app keeps audio and transcripts in **Settings**. Get permission before recording a meeting or saving voice profiles. Check important passages, especially in long Norwegian recordings where speech recognition can miss words.
 
-[**Download Local Capture 1.0.47**](https://github.com/Christoffer91/chansen-apps-releases/releases/download/dictation-v1.0.47/MacLocalCapture-1.0.47-147.dmg)
-
-</td>
-</tr>
-</table>
-
-[All releases](https://github.com/Christoffer91/chansen-apps-releases/releases) · [Release notes and checksums](https://github.com/Christoffer91/chansen-apps-releases/releases/tag/dictation-v1.0.47)
-
-## A look inside
-
-### Local Dictation
-
-![Local Dictation Home pane with recording controls](assets/local-dictation.png)
-
-### File transcription
-
-![Dictation file transcription pane with two synthetic example filenames](assets/file-transcription.png)
-
-*Both screenshots show real Local Dictation views rendered offscreen with synthetic sample data or an empty state. They contain no personal recordings or transcripts. Illustrations use a development build; details may differ from the downloadable release.*
-
-## Install and get started
-
-1. Download the DMG for the app you want. You can install both.
-2. Open the DMG and copy the app to **Applications**. Without administrator access, use your own `~/Applications` folder instead.
-3. Open the copied app. Choose and download a local speech model when prompted; the initial model download needs an internet connection.
-4. Allow microphone access for recording. Enable Accessibility access for Dictation's text insertion, or Screen Recording access for Capture features that need screen or system-audio capture, when requested.
-
-The release apps are Developer ID signed and notarized by Apple. For download verification, use the `SHA256SUMS` file attached to the same release.
-
-## Local processing and privacy
-
-Local speech models can transcribe on your Mac after the model is downloaded. Optional cloud features send data to the provider you configure, so choose the processing mode that fits your needs. Review each app's **Privacy** settings for local history and recording retention controls.
-
-## Updates
-
-Use **Check for Updates** in the app, or download a newer version from [Releases](https://github.com/Christoffer91/chansen-apps-releases/releases). This repository hosts the download files and Sparkle update feeds for both apps.
-
-The download links above point to the published **1.0.47** release.
-
-Long Norwegian recordings, particularly with VAD disabled, can still omit or misrecognize words. Review important transcripts and see the release notes for current limitations.
+When reporting a problem, include your app version, macOS version and steps with a made-up example. Keep recordings, transcripts, credentials and private screenshots out of public reports.
