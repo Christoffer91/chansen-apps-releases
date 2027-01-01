@@ -7,12 +7,12 @@ Write by voice or turn a meeting into a searchable transcript. After the first m
 | Local Dictation | Local Capture |
 | :--- | :--- |
 | Press a shortcut to speak into the app you’re using. Save spellings for names and technical terms. | Transcribe audio or video files. Record meetings with Day Log and review the text by speaker. |
-| **[Stable 1.0.65](https://github.com/Christoffer91/chansen-apps-releases/releases/download/dictation-v1.0.65/MacLocalDictation-1.0.65-1065.dmg "Download Local Dictation for Mac")** · [Beta 1.3.7](https://github.com/Christoffer91/chansen-apps-releases/releases/download/mac-beta-dictation-1.3.7-capture-1.2.6/MacLocalDictation-1.3.7-1115.dmg "Download Local Dictation beta for Mac") | **[Stable 1.0.65](https://github.com/Christoffer91/chansen-apps-releases/releases/download/dictation-v1.0.65/MacLocalCapture-1.0.65-165.dmg "Download Local Capture for Mac")** · [Beta 1.2.6](https://github.com/Christoffer91/chansen-apps-releases/releases/download/mac-beta-dictation-1.3.7-capture-1.2.6/MacLocalCapture-1.2.6-192.dmg "Download Local Capture beta for Mac") |
+| **[Stable 1.0.65](https://github.com/Christoffer91/chansen-apps-releases/releases/download/dictation-v1.0.65/MacLocalDictation-1.0.65-1065.dmg "Download Local Dictation for Mac")** · [Beta 1.4.1](https://github.com/Christoffer91/chansen-apps-releases/releases/download/mac-beta-dictation-1.4.1-capture-1.4.1/MacLocalDictation-1.4.1-1118.dmg "Download Local Dictation beta for Mac") | **[Stable 1.0.65](https://github.com/Christoffer91/chansen-apps-releases/releases/download/dictation-v1.0.65/MacLocalCapture-1.0.65-165.dmg "Download Local Capture for Mac")** · [Beta 1.4.1](https://github.com/Christoffer91/chansen-apps-releases/releases/download/mac-beta-dictation-1.4.1-capture-1.4.1/MacLocalCapture-1.4.1-195.dmg "Download Local Capture beta for Mac") |
 | ![Dictation with its microphone button and keyboard shortcut](assets/dictation-home.png) | ![Capture with options to open a file or start a Day Log](assets/capture-home.png) |
 
 Use **Stable** for everyday work. **Beta** lets you try newer features. Back up important work before switching. The previews use sample data and may differ from your version.
 
-[Stable notes and checksums](https://github.com/Christoffer91/chansen-apps-releases/releases/tag/dictation-v1.0.65) · [Beta notes and checksums](https://github.com/Christoffer91/chansen-apps-releases/releases/tag/mac-beta-dictation-1.3.7-capture-1.2.6) · [All releases](https://github.com/Christoffer91/chansen-apps-releases/releases)
+[Stable notes and checksums](https://github.com/Christoffer91/chansen-apps-releases/releases/tag/dictation-v1.0.65) · [Beta notes and checksums](https://github.com/Christoffer91/chansen-apps-releases/releases/tag/mac-beta-dictation-1.4.1-capture-1.4.1) · [All releases](https://github.com/Christoffer91/chansen-apps-releases/releases)
 
 ## Get started
 
